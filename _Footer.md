@@ -1,1 +1,1 @@
-# FOOTEr
+# FOOTER
